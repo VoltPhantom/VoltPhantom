@@ -29,4 +29,9 @@ The project includes automated checks (`node run-tests.js`) that also run throug
 - Email: [voltaichatbot@gmail.com](mailto:voltaichatbot@gmail.com)
 - YouTube: [@Nuri230](https://www.youtube.com/@Nuri230)
 
+## Social media
+
+- Facebook: [Volt AI Chatbot](https://www.facebook.com/voltaichatbot)
+- Instagram: [@aibot.business](https://www.instagram.com/aibot.business/)
+
 I am interested in genuine feedback, open-source collaboration, and professional conversations about web development, AI and automation.
